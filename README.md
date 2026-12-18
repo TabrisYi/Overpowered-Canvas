@@ -146,7 +146,8 @@ the file and after restarting Obsidian; a link to a card or a heading still goes
 edges, ink strokes) and stays on: press inside the selection to move it, and once a pen has
 been used, fingers move and zoom the board; on touch screens a selection moves right away,
 without a long press; cut in one undo step and paste under the pointer, with Cut / Copy / Paste
-buttons on tablets; coloring several cards colors the edges between them; presentations along edges or through frames
+buttons on tablets; a format painter copies colors, borders and other visual styles from a card or
+edge to matching selected items; coloring several cards colors the edges between them; presentations along edges or through frames
 (click a slide's name to hide or show its frame), presentations by layers (each step reveals a layer, building up or
 replacing the one before; base layers stay visible; per step the view stays, fits the layer or fits the whole canvas;
 layers fade in and out; the order is set in a sequence editor or from the Layers panel and saved in the canvas; the layers
@@ -240,6 +241,8 @@ still clickable ([docs/BENCHMARKS.md](docs/BENCHMARKS.md)).
 | Ctrl/Cmd+Alt+Shift+Arrows             | … as a decision (diamond)                                 |
 | → / Space / PageDown, ← / PageUp, Esc | Presentations (slides, frames, layer by layer)            |
 | Arrows, + / −, Home, Esc              | Walking through a map: child, parent, siblings; zoom      |
+| Selection toolbar or command palette | Copy a card or edge format, then paste it onto selected items |
+| Selection toolbar or command palette | Copy format from one item, then paste it onto selected items |
 
 These are the defaults. Every key can be changed, switched off or given a second key in the
 **Shortcuts** window (the **?** button of a canvas' side bar, the command palette, or the top of the

@@ -2942,7 +2942,7 @@ const style: TutorialDefinition = {
 	icon: "palette",
 	title: "tut.style.title",
 	summary: "tut.style.summary",
-	modules: ["node-borders", "node-templates", "floating-edges", "custom-colors", "variable-breakpoints"],
+	modules: ["node-borders", "node-templates", "floating-edges", "custom-colors", "variable-breakpoints", "format-painter"],
 	// Templates saved while practicing are not kept.
 	restoreSettings: [{ module: "node-templates", key: "templates" }],
 	board: (t) => ({
@@ -3037,6 +3037,26 @@ const style: TutorialDefinition = {
 				rt.select(["s-idea"]);
 				setExtra(rt, "s-idea", { breakpoint: 0 });
 				rt.canvas.rerenderViewport();
+			},
+		},
+		{
+			title: "tut.style.format.title",
+			body: "tut.style.format.body",
+			task: "tut.style.format.task",
+			touch: "tut.style.format.touch",
+			focus: ["s-task", "s-plan"],
+			enter: (rt) => rt.select(["s-task"]),
+			check: (rt) => {
+				const data = rt.now();
+				const source = findNode(data, "s-task");
+				const target = findNode(data, "s-plan");
+				return !!source && !!target && target.color === source.color && extraOf(target).border === extraOf(source).border;
+			},
+			demo: (rt) => {
+				rt.select(["s-task"]);
+				rt.canvas.menu.menuEl.querySelector<HTMLElement>(".opc-menu-copy-format")?.click();
+				rt.select(["s-plan"]);
+				rt.canvas.menu.menuEl.querySelector<HTMLElement>(".opc-menu-paste-format")?.click();
 			},
 		},
 		{ title: "tut.style.s7.title", body: "tut.style.s7.body" },
